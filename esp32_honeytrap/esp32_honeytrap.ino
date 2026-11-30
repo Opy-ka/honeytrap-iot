@@ -35,8 +35,8 @@ extern "C" {
 }
 
 // ======================= 1. KONFIGURASI WIFI & EMQX =========================
-const char* WIFI_SSID     = "Gopi_kunn";
-const char* WIFI_PASSWORD = "donaldjapil2";
+const char* WIFI_SSID     = "Wokwi-GUEST";
+const char* WIFI_PASSWORD = "";
 
 const char* MQTT_BROKER   = "c10481f8.ala.asia-southeast1.emqxsl.com";
 const int   MQTT_PORT     = 8883; // Port TLS EMQX Online

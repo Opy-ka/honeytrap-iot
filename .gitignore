@@ -25,6 +25,7 @@
 /storage/*.key
 /storage/pail
 /vendor
+/esp32_honeytrap/build/
 /stitch_honeytrap_iot_dashboard
 fix_layout.cjs
 fix_ui.cjs

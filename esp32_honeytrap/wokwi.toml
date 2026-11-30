@@ -1,0 +1,20 @@
+[wokwi]
+version = 1
+firmware = "build/esp32.esp32.esp32/esp32_honeytrap.ino.bin"
+elf = "build/esp32.esp32.esp32/esp32_honeytrap.ino.elf"
+
+[[net.forward]]
+from = "localhost:2121"
+to = "target:21"
+
+[[net.forward]]
+from = "localhost:2222"
+to = "target:22"
+
+[[net.forward]]
+from = "localhost:2323"
+to = "target:23"
+
+[[net.forward]]
+from = "localhost:8080"
+to = "target:80"
